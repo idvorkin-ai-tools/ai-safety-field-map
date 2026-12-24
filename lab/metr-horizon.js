@@ -1,5 +1,5 @@
 // evals/metr.html#the-time-horizon-metric maths: project METR's 50% time horizon forward. No DOM.
-// Inputs printed on the page: doubling about every 7 months; GPT-5 at ~2h17m against a
+// Inputs printed on the page: doubling about every 6 to 7 months (4 since 2023); GPT-5 at ~2h17m against a
 // 40-hour concern threshold (Technical AI Safety 3.4). A straight-line extrapolation, not a forecast.
 (function (root) {
   var START_H = 2 + 17 / 60, DOUBLING_MO = 7, THRESHOLD_H = 40;

@@ -10,7 +10,7 @@
     var p = 'mh' + H.uid();
     el.innerHTML = H.presets([['now', 'The GPT-5 measurement'], ['one', 'One doubling'], ['cross', 'Reaches 40 hours']]) +
       '<div class="lab-ctl">' + H.slider(p + '-m', 'Months after the GPT-5 measurement', 0, MAXMO, 1, 12) +
-      H.slider(p + '-d', 'Doubling time in months (the page says about 7)', 4, 12, 1, L.DOUBLING_MO) + '</div>' +
+      H.slider(p + '-d', 'Doubling time in months (about 6 to 7 since 2019, 4 since 2023)', 4, 12, 1, L.DOUBLING_MO) + '</div>' +
       '<svg viewBox="0 0 ' + W0 + ' 186" role="img" aria-labelledby="' + p + '-sum"><g id="' + p + '-g"></g></svg>' +
       '<div class="statgrid">' + H.stat('projected horizon', p + '-h') + H.stat('share of 40 hours', p + '-r') + H.stat('months to 40 hours', p + '-c') + '</div>' +
       H.sum(p + '-sum') + '<p class="lab-note">A straight-line extrapolation of a trend on METR\'s own task suite, as the page warns, not a forecast.</p>';
