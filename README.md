@@ -1,12 +1,5 @@
-# AI Safety — A Field Map
+# AI Safety, a field map (moved)
 
-A technical explainer for engineers crossing into AI safety / alignment. Same
-genre as the [Red Teaming ramp-up](https://idvorkin-ai-tools.github.io/red-teaming-ramp-up/):
-a dark field-map with a one-page explainer for each topic, source pinned at the top.
+Since December 2026 these pages live on the [AI Safety Front Door](https://idvorkin-ai-tools.github.io/safety.html) (repo [idvorkin-ai-tools.github.io](https://github.com/idvorkin-ai-tools/idvorkin-ai-tools.github.io), `front-door/`) and on the maps that cover each topic in more depth.
 
-**Live site:** https://idvorkin-ai-tools.github.io/ai-safety-field-map/
-
-Sections: the alignment problem · failure modes · the canon · alignment
-approaches · interpretability · evals & dangerous capabilities · governance ·
-a sequenced ramp-up. Static site (`index.html` + per-topic pages), served via
-GitHub Pages.
+Every old address here is a small pointer page that sends the reader to the new one, `#section` included. Keep them: other sites link here. What moved where: [the table](https://github.com/idvorkin-ai-tools/idvorkin-ai-tools.github.io/blob/main/docs/safety-audit/moves-2026-12.md). The full old pages are in this repo's history at [`91f52bc`](https://github.com/idvorkin-ai-tools/ai-safety-field-map/tree/91f52bc).
